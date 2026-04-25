@@ -1,0 +1,201 @@
+ID,Crop,Problem,Chemical_Input,Recommended_Usage,Organic_Alternative,Preparation_Method,Expected_Result
+1,Brinjal,Fruit Borer,Zinc Sulphate,Soil drench,Vermicompost,Soak overnight,Fruit Borer control
+2,Maize,Aphids,Imidacloprid,2 ml/L spray,Panchagavya,Compost naturally,Blast control
+3,Maize,Fruit Borer,MOP,50 kg/acre,Jeevamrutham,Soak overnight,Leaf Curl control
+4,Rice,Aphids,Imidacloprid,1 ml/L spray,Banana Peel Powder,Compost naturally,Blast control
+5,Cotton,Poor Growth,Mancozeb,50 kg/acre,Buttermilk Spray,Dilute before use,Healthy growth
+6,Chilli,Root Rot,DAP,1 ml/L spray,Buttermilk Spray,Ferment 7 days,Aphid control
+7,Groundnut,Fruit Borer,Chlorpyrifos,Soil drench,Panchagavya,Mix with water and spray,Healthy growth
+8,Tomato,Root Rot,MOP,Soil drench,Compost Tea,Dry and powder,Aphid control
+9,Cotton,Aphids,Copper Oxychloride,50 kg/acre,Banana Peel Powder,Compost naturally,Healthy growth
+10,Wheat,Leaf Curl,Carbendazim,25 kg/acre,Jeevamrutham,Ferment 7 days,Fruit Borer control
+11,Brinjal,Low Potassium,DAP,50 kg/acre,Banana Peel Powder,Mix with water and spray,Blast control
+12,Cotton,Fruit Borer,Chlorpyrifos,40 kg/acre,Neem Oil Spray,Dry and powder,Blast control
+13,Cotton,Low Phosphorus,Carbendazim,40 kg/acre,Buttermilk Spray,Compost naturally,Healthy growth
+14,Brinjal,Aphids,Urea,2 ml/L spray,Jeevamrutham,Compost naturally,Mildew control
+15,Cotton,Low Potassium,MOP,25 kg/acre,Banana Peel Powder,Dilute before use,Mildew control
+16,Groundnut,Poor Growth,DAP,40 kg/acre,Neem Seed Kernel Extract,Soak overnight,Aphid control
+17,Groundnut,Root Rot,Zinc Sulphate,1 ml/L spray,Banana Peel Powder,Mix with water and spray,Aphid control
+18,Brinjal,Leaf Curl,Cypermethrin,1 ml/L spray,Vermicompost,Soak overnight,Blast control
+19,Chilli,Low Phosphorus,Mancozeb,25 kg/acre,Vermicompost,Mix with water and spray,Mildew control
+20,Maize,Low Potassium,Carbendazim,40 kg/acre,Jeevamrutham,Dry and powder,Leaf Curl control
+21,Potato,Poor Growth,Mancozeb,2 ml/L spray,Neem Oil Spray,Soak overnight,Root Rot control
+22,Banana,Powdery Mildew,Copper Oxychloride,Soil drench,Compost Tea,Dry and powder,Blast control
+23,Potato,Leaf Curl,Zinc Sulphate,2 ml/L spray,Banana Peel Powder,Dry and powder,Mildew control
+24,Chilli,Root Rot,Imidacloprid,2 ml/L spray,Banana Peel Powder,Mix with water and spray,Leaf Curl control
+25,Maize,Blast Disease,Cypermethrin,40 kg/acre,Jeevamrutham,Mix with water and spray,Healthy growth
+26,Tomato,Fruit Borer,Imidacloprid,2 ml/L spray,Neem Seed Kernel Extract,Ferment 7 days,Root Rot control
+27,Wheat,Blast Disease,Zinc Sulphate,25 kg/acre,Jeevamrutham,Dilute before use,Aphid control
+28,Cotton,Powdery Mildew,Imidacloprid,Foliar spray,Vermicompost,Compost naturally,Root Rot control
+29,Cotton,Low Nitrogen,MOP,50 kg/acre,Neem Seed Kernel Extract,Soak overnight,Fruit Borer control
+30,Tomato,Low Potassium,Zinc Sulphate,Foliar spray,Compost Tea,Dry and powder,Blast control
+31,Brinjal,Low Phosphorus,Copper Oxychloride,25 kg/acre,Neem Seed Kernel Extract,Dilute before use,Healthy growth
+32,Tomato,Blast Disease,Urea,25 kg/acre,Neem Seed Kernel Extract,Dry and powder,Root Rot control
+33,Tomato,Aphids,Urea,Foliar spray,Banana Peel Powder,Mix with water and spray,Fruit Borer control
+34,Banana,Poor Growth,Mancozeb,1 ml/L spray,Buttermilk Spray,Dilute before use,Leaf Curl control
+35,Chilli,Low Nitrogen,Mancozeb,25 kg/acre,Vermicompost,Ferment 7 days,Aphid control
+36,Maize,Powdery Mildew,Carbendazim,1 ml/L spray,Panchagavya,Dry and powder,Aphid control
+37,Chilli,Poor Growth,Carbendazim,50 kg/acre,Vermicompost,Dry and powder,Mildew control
+38,Potato,Poor Growth,Mancozeb,40 kg/acre,Buttermilk Spray,Compost naturally,Mildew control
+39,Brinjal,Low Potassium,Zinc Sulphate,Foliar spray,Banana Peel Powder,Ferment 7 days,Leaf Curl control
+40,Groundnut,Powdery Mildew,Zinc Sulphate,2 ml/L spray,Vermicompost,Compost naturally,Mildew control
+41,Banana,Low Phosphorus,MOP,50 kg/acre,Neem Oil Spray,Dry and powder,Leaf Curl control
+42,Wheat,Leaf Curl,Mancozeb,25 kg/acre,Neem Oil Spray,Compost naturally,Fruit Borer control
+43,Maize,Leaf Curl,Zinc Sulphate,2 ml/L spray,Neem Oil Spray,Ferment 7 days,Mildew control
+44,Rice,Low Potassium,Cypermethrin,25 kg/acre,Neem Oil Spray,Mix with water and spray,Blast control
+45,Wheat,Powdery Mildew,Carbendazim,Foliar spray,Neem Seed Kernel Extract,Dry and powder,Leaf Curl control
+46,Brinjal,Blast Disease,DAP,25 kg/acre,Panchagavya,Dilute before use,Mildew control
+47,Tomato,Low Nitrogen,Zinc Sulphate,1 ml/L spray,Buttermilk Spray,Soak overnight,Healthy growth
+48,Maize,Fruit Borer,Urea,Soil drench,Banana Peel Powder,Mix with water and spray,Leaf Curl control
+49,Banana,Leaf Curl,Chlorpyrifos,1 ml/L spray,Jeevamrutham,Soak overnight,Fruit Borer control
+50,Banana,Leaf Curl,Carbendazim,Soil drench,Banana Peel Powder,Dilute before use,Healthy growth
+51,Banana,Fruit Borer,Cypermethrin,25 kg/acre,Neem Seed Kernel Extract,Compost naturally,Root Rot control
+52,Potato,Low Nitrogen,Urea,Foliar spray,Neem Seed Kernel Extract,Compost naturally,Mildew control
+53,Rice,Low Potassium,DAP,50 kg/acre,Panchagavya,Mix with water and spray,Blast control
+54,Cotton,Powdery Mildew,Urea,Foliar spray,Buttermilk Spray,Ferment 7 days,Blast control
+55,Wheat,Root Rot,Urea,Foliar spray,Buttermilk Spray,Dilute before use,Blast control
+56,Rice,Low Potassium,Carbendazim,40 kg/acre,Panchagavya,Soak overnight,Blast control
+57,Brinjal,Powdery Mildew,Carbendazim,50 kg/acre,Buttermilk Spray,Ferment 7 days,Blast control
+58,Brinjal,Fruit Borer,Chlorpyrifos,40 kg/acre,Neem Oil Spray,Dilute before use,Leaf Curl control
+59,Groundnut,Root Rot,Zinc Sulphate,25 kg/acre,Jeevamrutham,Mix with water and spray,Healthy growth
+60,Maize,Poor Growth,Carbendazim,50 kg/acre,Buttermilk Spray,Dry and powder,Mildew control
+61,Potato,Aphids,Chlorpyrifos,25 kg/acre,Jeevamrutham,Dry and powder,Blast control
+62,Potato,Leaf Curl,MOP,Foliar spray,Panchagavya,Ferment 7 days,Aphid control
+63,Tomato,Low Potassium,Zinc Sulphate,25 kg/acre,Neem Seed Kernel Extract,Soak overnight,Aphid control
+64,Brinjal,Leaf Curl,Chlorpyrifos,Foliar spray,Vermicompost,Dilute before use,Mildew control
+65,Rice,Low Potassium,Chlorpyrifos,1 ml/L spray,Neem Seed Kernel Extract,Mix with water and spray,Healthy growth
+66,Maize,Powdery Mildew,Urea,Soil drench,Panchagavya,Mix with water and spray,Root Rot control
+67,Chilli,Poor Growth,Imidacloprid,Foliar spray,Neem Seed Kernel Extract,Mix with water and spray,Aphid control
+68,Rice,Fruit Borer,Carbendazim,2 ml/L spray,Neem Oil Spray,Ferment 7 days,Aphid control
+69,Potato,Low Phosphorus,DAP,2 ml/L spray,Neem Oil Spray,Dry and powder,Leaf Curl control
+70,Wheat,Powdery Mildew,Zinc Sulphate,50 kg/acre,Vermicompost,Compost naturally,Mildew control
+71,Chilli,Aphids,Urea,40 kg/acre,Buttermilk Spray,Dilute before use,Fruit Borer control
+72,Potato,Low Potassium,Copper Oxychloride,50 kg/acre,Neem Seed Kernel Extract,Dry and powder,Root Rot control
+73,Wheat,Leaf Curl,MOP,25 kg/acre,Panchagavya,Ferment 7 days,Mildew control
+74,Banana,Aphids,Chlorpyrifos,1 ml/L spray,Buttermilk Spray,Soak overnight,Root Rot control
+75,Chilli,Leaf Curl,Urea,40 kg/acre,Vermicompost,Compost naturally,Fruit Borer control
+76,Cotton,Powdery Mildew,Imidacloprid,1 ml/L spray,Compost Tea,Ferment 7 days,Fruit Borer control
+77,Groundnut,Low Phosphorus,Imidacloprid,Foliar spray,Jeevamrutham,Compost naturally,Blast control
+78,Wheat,Fruit Borer,Copper Oxychloride,1 ml/L spray,Vermicompost,Compost naturally,Mildew control
+79,Groundnut,Blast Disease,Mancozeb,40 kg/acre,Neem Oil Spray,Soak overnight,Mildew control
+80,Cotton,Root Rot,Imidacloprid,Foliar spray,Neem Oil Spray,Soak overnight,Fruit Borer control
+81,Chilli,Poor Growth,Imidacloprid,50 kg/acre,Compost Tea,Compost naturally,Mildew control
+82,Groundnut,Aphids,Mancozeb,2 ml/L spray,Neem Oil Spray,Soak overnight,Healthy growth
+83,Wheat,Low Phosphorus,Imidacloprid,Foliar spray,Jeevamrutham,Soak overnight,Leaf Curl control
+84,Chilli,Fruit Borer,Carbendazim,40 kg/acre,Panchagavya,Dilute before use,Leaf Curl control
+85,Groundnut,Aphids,Mancozeb,50 kg/acre,Neem Oil Spray,Dilute before use,Aphid control
+86,Banana,Leaf Curl,Imidacloprid,50 kg/acre,Buttermilk Spray,Dry and powder,Blast control
+87,Potato,Leaf Curl,Chlorpyrifos,Soil drench,Jeevamrutham,Soak overnight,Root Rot control
+88,Potato,Fruit Borer,Imidacloprid,1 ml/L spray,Banana Peel Powder,Dilute before use,Root Rot control
+89,Tomato,Low Potassium,Imidacloprid,Soil drench,Compost Tea,Dilute before use,Aphid control
+90,Banana,Fruit Borer,DAP,Foliar spray,Compost Tea,Dilute before use,Fruit Borer control
+91,Potato,Powdery Mildew,MOP,50 kg/acre,Panchagavya,Dilute before use,Fruit Borer control
+92,Banana,Poor Growth,Carbendazim,Foliar spray,Jeevamrutham,Dilute before use,Blast control
+93,Groundnut,Powdery Mildew,Cypermethrin,25 kg/acre,Banana Peel Powder,Ferment 7 days,Blast control
+94,Tomato,Low Nitrogen,MOP,40 kg/acre,Vermicompost,Ferment 7 days,Mildew control
+95,Cotton,Aphids,DAP,40 kg/acre,Compost Tea,Mix with water and spray,Healthy growth
+96,Chilli,Powdery Mildew,Imidacloprid,50 kg/acre,Vermicompost,Dry and powder,Leaf Curl control
+97,Maize,Low Phosphorus,Zinc Sulphate,25 kg/acre,Compost Tea,Mix with water and spray,Fruit Borer control
+98,Cotton,Leaf Curl,Copper Oxychloride,50 kg/acre,Panchagavya,Dilute before use,Mildew control
+99,Cotton,Powdery Mildew,Copper Oxychloride,1 ml/L spray,Compost Tea,Soak overnight,Mildew control
+100,Tomato,Low Nitrogen,Imidacloprid,50 kg/acre,Vermicompost,Soak overnight,Blast control
+101,Brinjal,Blast Disease,Chlorpyrifos,2 ml/L spray,Jeevamrutham,Dilute before use,Root Rot control
+102,Banana,Powdery Mildew,Zinc Sulphate,50 kg/acre,Panchagavya,Dry and powder,Fruit Borer control
+103,Cotton,Poor Growth,Mancozeb,1 ml/L spray,Compost Tea,Dilute before use,Leaf Curl control
+104,Wheat,Poor Growth,Zinc Sulphate,1 ml/L spray,Vermicompost,Dilute before use,Blast control
+105,Cotton,Root Rot,Chlorpyrifos,2 ml/L spray,Compost Tea,Compost naturally,Aphid control
+106,Rice,Root Rot,Urea,25 kg/acre,Banana Peel Powder,Ferment 7 days,Fruit Borer control
+107,Wheat,Powdery Mildew,Urea,50 kg/acre,Banana Peel Powder,Dilute before use,Blast control
+108,Maize,Low Potassium,Urea,Soil drench,Buttermilk Spray,Soak overnight,Leaf Curl control
+109,Groundnut,Blast Disease,Copper Oxychloride,40 kg/acre,Buttermilk Spray,Soak overnight,Leaf Curl control
+110,Maize,Low Potassium,MOP,Foliar spray,Banana Peel Powder,Soak overnight,Leaf Curl control
+111,Maize,Root Rot,MOP,25 kg/acre,Banana Peel Powder,Mix with water and spray,Root Rot control
+112,Cotton,Powdery Mildew,Mancozeb,25 kg/acre,Buttermilk Spray,Soak overnight,Mildew control
+113,Tomato,Low Phosphorus,DAP,2 ml/L spray,Panchagavya,Compost naturally,Fruit Borer control
+114,Chilli,Leaf Curl,MOP,Soil drench,Neem Oil Spray,Compost naturally,Mildew control
+115,Brinjal,Leaf Curl,Copper Oxychloride,50 kg/acre,Neem Seed Kernel Extract,Mix with water and spray,Blast control
+116,Brinjal,Powdery Mildew,Mancozeb,25 kg/acre,Compost Tea,Compost naturally,Healthy growth
+117,Cotton,Blast Disease,Mancozeb,1 ml/L spray,Buttermilk Spray,Dilute before use,Aphid control
+118,Groundnut,Blast Disease,Chlorpyrifos,50 kg/acre,Buttermilk Spray,Mix with water and spray,Mildew control
+119,Banana,Poor Growth,DAP,1 ml/L spray,Vermicompost,Mix with water and spray,Leaf Curl control
+120,Tomato,Aphids,Copper Oxychloride,1 ml/L spray,Panchagavya,Mix with water and spray,Fruit Borer control
+121,Groundnut,Blast Disease,Imidacloprid,50 kg/acre,Neem Seed Kernel Extract,Soak overnight,Healthy growth
+122,Groundnut,Blast Disease,Urea,40 kg/acre,Panchagavya,Compost naturally,Root Rot control
+123,Tomato,Leaf Curl,Carbendazim,25 kg/acre,Neem Seed Kernel Extract,Mix with water and spray,Root Rot control
+124,Tomato,Low Potassium,Urea,Foliar spray,Buttermilk Spray,Mix with water and spray,Root Rot control
+125,Maize,Low Nitrogen,Copper Oxychloride,25 kg/acre,Neem Seed Kernel Extract,Dilute before use,Aphid control
+126,Maize,Root Rot,Cypermethrin,2 ml/L spray,Buttermilk Spray,Compost naturally,Fruit Borer control
+127,Brinjal,Low Phosphorus,MOP,Foliar spray,Banana Peel Powder,Dry and powder,Root Rot control
+128,Rice,Root Rot,Carbendazim,50 kg/acre,Neem Seed Kernel Extract,Ferment 7 days,Blast control
+129,Tomato,Low Phosphorus,Urea,25 kg/acre,Neem Oil Spray,Dilute before use,Aphid control
+130,Potato,Powdery Mildew,Carbendazim,50 kg/acre,Neem Seed Kernel Extract,Soak overnight,Root Rot control
+131,Maize,Root Rot,Carbendazim,2 ml/L spray,Jeevamrutham,Dry and powder,Aphid control
+132,Brinjal,Blast Disease,Mancozeb,2 ml/L spray,Panchagavya,Mix with water and spray,Fruit Borer control
+133,Chilli,Low Potassium,Imidacloprid,25 kg/acre,Jeevamrutham,Mix with water and spray,Fruit Borer control
+134,Banana,Aphids,Mancozeb,Soil drench,Compost Tea,Dilute before use,Healthy growth
+135,Tomato,Poor Growth,Chlorpyrifos,2 ml/L spray,Compost Tea,Soak overnight,Leaf Curl control
+136,Tomato,Low Potassium,Urea,2 ml/L spray,Neem Oil Spray,Ferment 7 days,Leaf Curl control
+137,Cotton,Low Phosphorus,Cypermethrin,50 kg/acre,Vermicompost,Ferment 7 days,Leaf Curl control
+138,Chilli,Poor Growth,Cypermethrin,50 kg/acre,Panchagavya,Mix with water and spray,Healthy growth
+139,Banana,Blast Disease,MOP,Soil drench,Vermicompost,Compost naturally,Aphid control
+140,Brinjal,Root Rot,Zinc Sulphate,50 kg/acre,Panchagavya,Dry and powder,Aphid control
+141,Potato,Low Potassium,Mancozeb,2 ml/L spray,Compost Tea,Dilute before use,Fruit Borer control
+142,Banana,Root Rot,MOP,40 kg/acre,Panchagavya,Soak overnight,Aphid control
+143,Cotton,Powdery Mildew,DAP,Foliar spray,Neem Seed Kernel Extract,Soak overnight,Healthy growth
+144,Maize,Low Potassium,Mancozeb,Soil drench,Neem Seed Kernel Extract,Ferment 7 days,Aphid control
+145,Rice,Fruit Borer,Urea,1 ml/L spray,Neem Oil Spray,Dilute before use,Healthy growth
+146,Rice,Low Potassium,Chlorpyrifos,25 kg/acre,Banana Peel Powder,Soak overnight,Blast control
+147,Banana,Low Phosphorus,Copper Oxychloride,2 ml/L spray,Vermicompost,Dry and powder,Healthy growth
+148,Maize,Powdery Mildew,Carbendazim,40 kg/acre,Neem Seed Kernel Extract,Compost naturally,Mildew control
+149,Groundnut,Aphids,Cypermethrin,Foliar spray,Compost Tea,Dry and powder,Blast control
+150,Chilli,Fruit Borer,MOP,1 ml/L spray,Buttermilk Spray,Soak overnight,Leaf Curl control
+151,Wheat,Low Nitrogen,Chlorpyrifos,40 kg/acre,Buttermilk Spray,Dilute before use,Blast control
+152,Tomato,Low Potassium,Copper Oxychloride,25 kg/acre,Neem Seed Kernel Extract,Soak overnight,Blast control
+153,Potato,Aphids,MOP,50 kg/acre,Buttermilk Spray,Dilute before use,Fruit Borer control
+154,Rice,Poor Growth,Copper Oxychloride,Foliar spray,Jeevamrutham,Dry and powder,Fruit Borer control
+155,Banana,Low Potassium,Chlorpyrifos,40 kg/acre,Panchagavya,Mix with water and spray,Blast control
+156,Cotton,Leaf Curl,Carbendazim,2 ml/L spray,Buttermilk Spray,Soak overnight,Leaf Curl control
+157,Potato,Aphids,DAP,50 kg/acre,Neem Seed Kernel Extract,Dry and powder,Mildew control
+158,Wheat,Blast Disease,Urea,2 ml/L spray,Panchagavya,Ferment 7 days,Leaf Curl control
+159,Banana,Powdery Mildew,DAP,Soil drench,Compost Tea,Dilute before use,Aphid control
+160,Potato,Leaf Curl,DAP,50 kg/acre,Panchagavya,Ferment 7 days,Mildew control
+161,Banana,Powdery Mildew,Chlorpyrifos,50 kg/acre,Vermicompost,Compost naturally,Blast control
+162,Wheat,Low Potassium,Urea,Soil drench,Neem Seed Kernel Extract,Compost naturally,Leaf Curl control
+163,Groundnut,Low Potassium,Mancozeb,Foliar spray,Banana Peel Powder,Mix with water and spray,Root Rot control
+164,Tomato,Low Nitrogen,Zinc Sulphate,2 ml/L spray,Vermicompost,Soak overnight,Root Rot control
+165,Brinjal,Powdery Mildew,Zinc Sulphate,25 kg/acre,Buttermilk Spray,Dilute before use,Healthy growth
+166,Banana,Low Phosphorus,Imidacloprid,Soil drench,Buttermilk Spray,Ferment 7 days,Root Rot control
+167,Cotton,Blast Disease,Cypermethrin,Soil drench,Panchagavya,Dilute before use,Aphid control
+168,Tomato,Fruit Borer,Copper Oxychloride,Foliar spray,Neem Oil Spray,Mix with water and spray,Fruit Borer control
+169,Banana,Blast Disease,Imidacloprid,25 kg/acre,Banana Peel Powder,Dry and powder,Mildew control
+170,Banana,Aphids,MOP,Soil drench,Compost Tea,Ferment 7 days,Blast control
+171,Rice,Aphids,Zinc Sulphate,Soil drench,Neem Oil Spray,Compost naturally,Fruit Borer control
+172,Cotton,Low Nitrogen,MOP,2 ml/L spray,Banana Peel Powder,Ferment 7 days,Leaf Curl control
+173,Chilli,Poor Growth,Mancozeb,50 kg/acre,Panchagavya,Dilute before use,Mildew control
+174,Groundnut,Low Phosphorus,Imidacloprid,Foliar spray,Buttermilk Spray,Dilute before use,Mildew control
+175,Chilli,Blast Disease,Mancozeb,50 kg/acre,Neem Seed Kernel Extract,Ferment 7 days,Leaf Curl control
+176,Maize,Fruit Borer,Urea,Foliar spray,Vermicompost,Ferment 7 days,Healthy growth
+177,Rice,Leaf Curl,Carbendazim,50 kg/acre,Buttermilk Spray,Ferment 7 days,Blast control
+178,Potato,Fruit Borer,Copper Oxychloride,1 ml/L spray,Buttermilk Spray,Compost naturally,Blast control
+179,Rice,Aphids,Chlorpyrifos,50 kg/acre,Neem Oil Spray,Soak overnight,Blast control
+180,Brinjal,Leaf Curl,Cypermethrin,2 ml/L spray,Compost Tea,Dilute before use,Healthy growth
+181,Rice,Root Rot,Imidacloprid,50 kg/acre,Vermicompost,Mix with water and spray,Leaf Curl control
+182,Groundnut,Root Rot,Mancozeb,50 kg/acre,Buttermilk Spray,Soak overnight,Root Rot control
+183,Rice,Leaf Curl,DAP,2 ml/L spray,Banana Peel Powder,Dry and powder,Fruit Borer control
+184,Cotton,Poor Growth,DAP,Foliar spray,Panchagavya,Dry and powder,Healthy growth
+185,Maize,Poor Growth,Imidacloprid,40 kg/acre,Jeevamrutham,Dilute before use,Fruit Borer control
+186,Wheat,Low Phosphorus,Mancozeb,40 kg/acre,Panchagavya,Compost naturally,Leaf Curl control
+187,Tomato,Poor Growth,Urea,40 kg/acre,Panchagavya,Ferment 7 days,Fruit Borer control
+188,Cotton,Aphids,Imidacloprid,25 kg/acre,Compost Tea,Mix with water and spray,Fruit Borer control
+189,Banana,Blast Disease,Copper Oxychloride,50 kg/acre,Panchagavya,Dilute before use,Fruit Borer control
+190,Maize,Blast Disease,Zinc Sulphate,2 ml/L spray,Neem Seed Kernel Extract,Mix with water and spray,Aphid control
+191,Maize,Blast Disease,Mancozeb,2 ml/L spray,Vermicompost,Compost naturally,Fruit Borer control
+192,Banana,Aphids,Zinc Sulphate,25 kg/acre,Vermicompost,Compost naturally,Root Rot control
+193,Wheat,Leaf Curl,Mancozeb,25 kg/acre,Panchagavya,Dilute before use,Root Rot control
+194,Brinjal,Leaf Curl,Mancozeb,40 kg/acre,Vermicompost,Ferment 7 days,Blast control
+195,Cotton,Poor Growth,Urea,50 kg/acre,Buttermilk Spray,Compost naturally,Mildew control
+196,Banana,Root Rot,Zinc Sulphate,Foliar spray,Vermicompost,Dry and powder,Leaf Curl control
+197,Brinjal,Fruit Borer,MOP,Soil drench,Neem Seed Kernel Extract,Mix with water and spray,Aphid control
+198,Chilli,Low Potassium,Zinc Sulphate,1 ml/L spray,Compost Tea,Mix with water and spray,Healthy growth
+199,Banana,Fruit Borer,MOP,40 kg/acre,Buttermilk Spray,Compost naturally,Blast control
+200,Potato,Poor Growth,Chlorpyrifos,40 kg/acre,Neem Seed Kernel Extract,Soak overnight,Mildew control
